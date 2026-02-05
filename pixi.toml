@@ -1,0 +1,10 @@
+[workspace]
+channels = ["conda-forge"]
+name = "frontend-interview-prep"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+nodejs = "24.*"
